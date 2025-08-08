@@ -1,0 +1,94 @@
+[12-Jun-2025 14:14:13 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php:20) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/inserir_venda.php on line 66
+[12-Jun-2025 14:21:15 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php:20) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/inserir_venda.php on line 66
+[12-Jun-2025 14:21:51 America/Fortaleza] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function alert(), 1 passed in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 56 and exactly 2 expected in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php:17
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php(56): alert('Venda atualizad...')
+#1 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 17
+[12-Jun-2025 14:23:26 America/Fortaleza] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function alert(), 1 passed in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 56 and exactly 2 expected in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php:17
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php(56): alert('Venda atualizad...')
+#1 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 17
+[12-Jun-2025 14:24:26 America/Fortaleza] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function alert(), 1 passed in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 56 and exactly 2 expected in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php:17
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php(56): alert('Venda atualizad...')
+#1 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 17
+[12-Jun-2025 16:28:16 America/Fortaleza] PHP Warning:  Array to string conversion in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/inserir_venda.php on line 31
+[20-Jun-2025 09:00:51 America/Fortaleza] PHP Warning:  Array to string conversion in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/inserir_venda.php on line 48
+[20-Jun-2025 09:00:51 America/Fortaleza] PHP Warning:  Array to string conversion in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/inserir_venda.php on line 48
+[20-Jun-2025 09:22:44 America/Fortaleza] PHP Warning:  Array to string conversion in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/inserir_venda.php on line 48
+[20-Jun-2025 09:22:44 America/Fortaleza] PHP Warning:  Array to string conversion in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/inserir_venda.php on line 48
+[20-Jun-2025 09:27:55 America/Fortaleza] PHP Warning:  Array to string conversion in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/inserir_venda.php on line 48
+[20-Jun-2025 09:27:55 America/Fortaleza] PHP Warning:  Array to string conversion in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/inserir_venda.php on line 48
+[20-Jun-2025 09:29:40 America/Fortaleza] PHP Warning:  Array to string conversion in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/inserir_venda.php on line 48
+[20-Jun-2025 09:29:40 America/Fortaleza] PHP Warning:  Array to string conversion in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/inserir_venda.php on line 48
+[20-Jun-2025 09:39:34 America/Fortaleza] PHP Warning:  Array to string conversion in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/inserir_venda.php on line 48
+[20-Jun-2025 09:39:34 America/Fortaleza] PHP Warning:  Array to string conversion in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/inserir_venda.php on line 48
+[18-Jul-2025 14:12:51 America/Fortaleza] PHP Warning:  Undefined array key 4 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[18-Jul-2025 14:12:51 America/Fortaleza] PHP Warning:  Undefined array key 5 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:32:03 America/Fortaleza] PHP Warning:  Undefined array key 6 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:32:03 America/Fortaleza] PHP Warning:  Undefined array key 7 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:32:03 America/Fortaleza] PHP Warning:  Undefined array key 8 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:32:03 America/Fortaleza] PHP Warning:  Undefined array key 9 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:34:51 America/Fortaleza] PHP Warning:  Undefined array key 7 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:34:51 America/Fortaleza] PHP Warning:  Undefined array key 8 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:34:51 America/Fortaleza] PHP Warning:  Undefined array key 9 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:34:51 America/Fortaleza] PHP Warning:  Undefined array key 10 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:34:51 America/Fortaleza] PHP Warning:  Undefined array key 11 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:36:07 America/Fortaleza] PHP Warning:  Undefined array key 7 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:36:07 America/Fortaleza] PHP Warning:  Undefined array key 8 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:36:07 America/Fortaleza] PHP Warning:  Undefined array key 9 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:36:07 America/Fortaleza] PHP Warning:  Undefined array key 10 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:36:07 America/Fortaleza] PHP Warning:  Undefined array key 11 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:37:45 America/Fortaleza] PHP Warning:  Undefined array key 7 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:37:45 America/Fortaleza] PHP Warning:  Undefined array key 8 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:37:45 America/Fortaleza] PHP Warning:  Undefined array key 9 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:37:45 America/Fortaleza] PHP Warning:  Undefined array key 10 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:37:45 America/Fortaleza] PHP Warning:  Undefined array key 11 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:38:29 America/Fortaleza] PHP Warning:  Undefined array key 5 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:38:29 America/Fortaleza] PHP Warning:  Undefined array key 6 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:38:29 America/Fortaleza] PHP Warning:  Undefined array key 7 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:38:29 America/Fortaleza] PHP Warning:  Undefined array key 8 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:39:17 America/Fortaleza] PHP Warning:  Undefined array key 7 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:39:17 America/Fortaleza] PHP Warning:  Undefined array key 8 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:39:17 America/Fortaleza] PHP Warning:  Undefined array key 9 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:39:17 America/Fortaleza] PHP Warning:  Undefined array key 10 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:39:17 America/Fortaleza] PHP Warning:  Undefined array key 11 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:39:19 America/Fortaleza] PHP Warning:  Undefined array key 5 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:39:19 America/Fortaleza] PHP Warning:  Undefined array key 6 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:39:19 America/Fortaleza] PHP Warning:  Undefined array key 7 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:39:19 America/Fortaleza] PHP Warning:  Undefined array key 8 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:40:42 America/Fortaleza] PHP Warning:  Undefined array key 8 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:40:42 America/Fortaleza] PHP Warning:  Undefined array key 9 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:40:42 America/Fortaleza] PHP Warning:  Undefined array key 10 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:40:42 America/Fortaleza] PHP Warning:  Undefined array key 11 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 09:40:42 America/Fortaleza] PHP Warning:  Undefined array key 12 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 76
+[21-Jul-2025 10:40:45 America/Fortaleza] PHP Warning:  Undefined array key 2 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 64
+[21-Jul-2025 10:40:45 America/Fortaleza] PHP Warning:  Undefined array key 2 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 65
+[21-Jul-2025 10:40:45 America/Fortaleza] PHP Warning:  Undefined array key 3 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 71
+[21-Jul-2025 10:54:29 America/Fortaleza] PHP Warning:  Undefined array key 1 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 64
+[21-Jul-2025 10:54:29 America/Fortaleza] PHP Warning:  Undefined array key 1 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 65
+[21-Jul-2025 10:54:29 America/Fortaleza] PHP Warning:  Undefined array key 2 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 71
+[21-Jul-2025 10:55:23 America/Fortaleza] PHP Warning:  Undefined array key 3 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 64
+[21-Jul-2025 10:55:23 America/Fortaleza] PHP Warning:  Undefined array key 3 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 65
+[21-Jul-2025 10:55:23 America/Fortaleza] PHP Warning:  Undefined array key 4 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 71
+[04-Aug-2025 10:04:34 America/Fortaleza] PHP Warning:  Undefined array key 2 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 64
+[04-Aug-2025 10:04:34 America/Fortaleza] PHP Warning:  Undefined array key 2 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 65
+[04-Aug-2025 10:04:34 America/Fortaleza] PHP Warning:  Undefined array key 4 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 71
+[04-Aug-2025 10:04:34 America/Fortaleza] PHP Warning:  Undefined array key 3 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 64
+[04-Aug-2025 10:04:34 America/Fortaleza] PHP Warning:  Undefined array key 3 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 65
+[04-Aug-2025 10:04:34 America/Fortaleza] PHP Warning:  Undefined array key 5 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 71
+[04-Aug-2025 14:11:20 America/Fortaleza] PHP Warning:  Undefined array key 1 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 64
+[04-Aug-2025 14:11:20 America/Fortaleza] PHP Warning:  Undefined array key 1 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 65
+[04-Aug-2025 14:11:20 America/Fortaleza] PHP Warning:  Undefined array key 3 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 71
+[04-Aug-2025 14:11:20 America/Fortaleza] PHP Warning:  Undefined array key 2 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 64
+[04-Aug-2025 14:11:20 America/Fortaleza] PHP Warning:  Undefined array key 2 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 65
+[04-Aug-2025 14:11:20 America/Fortaleza] PHP Warning:  Undefined array key 4 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 71
+[04-Aug-2025 14:11:42 America/Fortaleza] PHP Warning:  Undefined array key 1 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 64
+[04-Aug-2025 14:11:42 America/Fortaleza] PHP Warning:  Undefined array key 1 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 65
+[04-Aug-2025 14:11:42 America/Fortaleza] PHP Warning:  Undefined array key 3 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 71
+[04-Aug-2025 14:11:42 America/Fortaleza] PHP Warning:  Undefined array key 2 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 64
+[04-Aug-2025 14:11:42 America/Fortaleza] PHP Warning:  Undefined array key 2 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 65
+[04-Aug-2025 14:11:42 America/Fortaleza] PHP Warning:  Undefined array key 4 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/atualizar_venda.php on line 71

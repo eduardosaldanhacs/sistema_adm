@@ -1,0 +1,567 @@
+[12-Jun-2025 12:57:59 America/Fortaleza] PHP Warning:  Undefined variable $T in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 4
+[12-Jun-2025 12:57:59 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'sistlavan'@'localhost' (using password: YES) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php:8
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php(8): mysqli->__construct('localhost', 'sistlavan', Object(SensitiveParameterValue), 'sistlavan')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(2): require_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 8
+[12-Jun-2025 13:02:49 America/Fortaleza] PHP Warning:  Undefined variable $T in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 4
+[12-Jun-2025 13:02:49 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'sistlavan'@'localhost' (using password: YES) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php:8
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php(8): mysqli->__construct('localhost', 'sistlavan', Object(SensitiveParameterValue), 'sistlavan')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(2): require_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 8
+[12-Jun-2025 13:03:29 America/Fortaleza] PHP Warning:  Undefined variable $T in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 4
+[12-Jun-2025 13:03:29 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'sistlavan'@'localhost' (using password: YES) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php:8
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php(8): mysqli->__construct('localhost', 'sistlavan', Object(SensitiveParameterValue), 'sistlavan')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(2): require_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 8
+[12-Jun-2025 13:03:35 America/Fortaleza] PHP Warning:  Undefined variable $T in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 4
+[12-Jun-2025 13:03:35 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'sistlavan'@'localhost' (using password: YES) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php:8
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php(8): mysqli->__construct('localhost', 'sistlavan', Object(SensitiveParameterValue), 'sistlavan')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(2): require_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 8
+[12-Jun-2025 13:06:16 America/Fortaleza] PHP Warning:  Undefined variable $T in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 4
+[12-Jun-2025 13:06:16 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'sistlavan'@'localhost' (using password: YES) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php:8
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php(8): mysqli->__construct('localhost', 'sistlavan', Object(SensitiveParameterValue), 'sistlavan')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(2): require_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 8
+[12-Jun-2025 13:06:18 America/Fortaleza] PHP Warning:  Undefined variable $T in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 4
+[12-Jun-2025 13:06:18 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'sistlavan'@'localhost' (using password: YES) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php:8
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php(8): mysqli->__construct('localhost', 'sistlavan', Object(SensitiveParameterValue), 'sistlavan')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(2): require_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 8
+[12-Jun-2025 13:07:50 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'sistlavan'@'localhost' (using password: YES) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php:8
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php(8): mysqli->__construct('localhost', 'sistlavan', Object(SensitiveParameterValue), 'sistlavan')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(2): require_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 8
+[12-Jun-2025 13:09:03 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'sistlavan'@'108.167.188.73' (using password: YES) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php:8
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php(8): mysqli->__construct('108.167.188.73', 'sistlavan', Object(SensitiveParameterValue), 'sistlavan')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(2): require_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 8
+[12-Jun-2025 13:09:05 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'sistlavan'@'108.167.188.73' (using password: YES) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php:8
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php(8): mysqli->__construct('108.167.188.73', 'sistlavan', Object(SensitiveParameterValue), 'sistlavan')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(2): require_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/includes/connect.php on line 8
+[12-Jun-2025 13:21:19 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/webdbs73/lavanderiarenovacao.com.br/sistema/autenticar.php:14) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/autenticar.php on line 26
+[12-Jun-2025 14:16:45 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:43) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/usuarios/editar_tipos_usuarios.php on line 27
+[12-Jun-2025 14:17:13 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:43) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/usuarios/editar_tipos_usuarios.php on line 27
+[12-Jun-2025 14:33:11 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 56
+[12-Jun-2025 14:33:11 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 56
+[12-Jun-2025 14:33:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 56
+[12-Jun-2025 14:33:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 56
+[12-Jun-2025 14:34:38 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 56
+[12-Jun-2025 14:34:38 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 56
+[12-Jun-2025 14:34:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 56
+[12-Jun-2025 14:34:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 56
+[12-Jun-2025 14:34:57 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 56
+[12-Jun-2025 14:34:57 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 56
+[12-Jun-2025 14:35:04 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 56
+[12-Jun-2025 14:35:04 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 56
+[12-Jun-2025 14:35:30 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 56
+[12-Jun-2025 14:35:30 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 56
+[12-Jun-2025 14:37:19 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 14:37:19 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 14:37:52 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 14:37:52 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 14:38:48 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:43) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/produtos/excluir_produto.php on line 11
+[12-Jun-2025 14:38:55 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:43) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/produtos/excluir_produto.php on line 11
+[12-Jun-2025 14:40:04 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 14:40:04 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 14:41:00 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 14:41:00 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 14:41:08 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:43) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/produtos/editar_produto.php on line 20
+[12-Jun-2025 14:52:05 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 14:52:05 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:15:09 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:15:09 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:16:05 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:16:05 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:20:37 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:20:37 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:21:46 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:21:46 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:22:46 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:22:46 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:33:14 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:22 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:31 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:32 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:32 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:32 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:32 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:32 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:32 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:32 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:32 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:32 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:32 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[12-Jun-2025 15:36:32 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 14:41:31 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 14:41:31 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 14:41:31 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 14:41:31 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 14:41:31 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 14:41:31 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 14:41:31 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 14:41:31 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 14:41:31 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 14:41:31 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:03:26 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?data_venda BETWEEN ? AND ? ORDER BY v.id DESC' at line 16 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:85
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(85): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 85
+[13-Jun-2025 15:04:20 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?data_cadastro BETWEEN ? AND ? ORDER BY v.id DESC' at line 16 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:85
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(85): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 85
+[13-Jun-2025 15:05:29 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'data_cadastro BETWEEN ? AND ? ORDER BY v.id DESC' at line 16 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:85
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(85): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 85
+[13-Jun-2025 15:07:03 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'data_cadastro BETWEEN ? AND ? ORDER BY v.id DESC' at line 16 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:88
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(88): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 88
+[13-Jun-2025 15:09:50 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:09:50 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:09:50 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:09:50 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:09:50 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:09:50 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:09:50 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:09:50 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:09:50 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:09:50 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:09:50 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:09:50 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:20:57 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:20:57 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:20:57 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:20:57 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:20:57 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:20:57 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:20:57 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:20:57 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:20:57 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:20:57 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:20:57 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:20:57 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:24:19 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:24:19 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:24:19 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:24:19 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:24:19 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:24:19 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:24:19 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:24:19 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:24:19 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:24:19 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:24:19 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:24:19 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:29:39 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:43) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/contas_receber/excluir_contas_receber.php on line 15
+[13-Jun-2025 15:32:09 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:32:09 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:32:09 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:32:09 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:32:09 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:32:09 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:32:09 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:32:09 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:32:09 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:32:09 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:32:09 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:58:58 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:58:58 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:58:58 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:58:58 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:58:58 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:58:58 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:58:58 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:58:58 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:58:58 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:58:58 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 15:58:58 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:00:15 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/usuarios/editar_usuario.php on line 32
+[13-Jun-2025 16:00:15 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'teste1234' for key 'usuario' in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/usuarios/editar_usuario.php:33
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/usuarios/editar_usuario.php(33): mysqli_stmt->execute()
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(331): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/usuarios/editar_usuario.php on line 33
+[13-Jun-2025 16:00:45 America/Fortaleza] PHP Fatal error:  Uncaught TypeError: explode(): Argument #2 ($string) must be of type string, array given in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:128
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(128): explode(',', Array)
+#1 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php on line 128
+[13-Jun-2025 16:00:47 America/Fortaleza] PHP Fatal error:  Uncaught TypeError: explode(): Argument #2 ($string) must be of type string, array given in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:128
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(128): explode(',', Array)
+#1 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php on line 128
+[13-Jun-2025 16:00:49 America/Fortaleza] PHP Fatal error:  Uncaught TypeError: explode(): Argument #2 ($string) must be of type string, array given in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:128
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(128): explode(',', Array)
+#1 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php on line 128
+[13-Jun-2025 16:00:52 America/Fortaleza] PHP Fatal error:  Uncaught TypeError: explode(): Argument #2 ($string) must be of type string, array given in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:128
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(128): explode(',', Array)
+#1 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php on line 128
+[13-Jun-2025 16:00:53 America/Fortaleza] PHP Fatal error:  Uncaught TypeError: explode(): Argument #2 ($string) must be of type string, array given in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:128
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(128): explode(',', Array)
+#1 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php on line 128
+[13-Jun-2025 16:01:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:01:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:01:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:01:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:01:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:01:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:01:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:01:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:01:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:01:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:01:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:01:34 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:43) in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/usuarios/excluir_usuario.php on line 14
+[13-Jun-2025 16:05:08 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/usuarios/editar_usuario.php on line 32
+[13-Jun-2025 16:05:10 America/Fortaleza] PHP Fatal error:  Uncaught TypeError: explode(): Argument #2 ($string) must be of type string, array given in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:128
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(128): explode(',', Array)
+#1 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php on line 128
+[13-Jun-2025 16:05:15 America/Fortaleza] PHP Fatal error:  Uncaught TypeError: explode(): Argument #2 ($string) must be of type string, array given in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:128
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(128): explode(',', Array)
+#1 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php on line 128
+[13-Jun-2025 16:05:54 America/Fortaleza] PHP Fatal error:  Uncaught TypeError: explode(): Argument #2 ($string) must be of type string, array given in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:128
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(128): explode(',', Array)
+#1 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php on line 128
+[13-Jun-2025 16:05:57 America/Fortaleza] PHP Fatal error:  Uncaught TypeError: explode(): Argument #2 ($string) must be of type string, array given in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:128
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(128): explode(',', Array)
+#1 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php on line 128
+[13-Jun-2025 16:05:57 America/Fortaleza] PHP Fatal error:  Uncaught TypeError: explode(): Argument #2 ($string) must be of type string, array given in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php:128
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(128): explode(',', Array)
+#1 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php on line 128
+[13-Jun-2025 16:06:21 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:06:21 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:06:21 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:06:21 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:06:21 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:06:21 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:06:21 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:06:21 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:06:21 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:06:21 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[13-Jun-2025 16:06:21 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:17 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:17 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:17 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:17 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:17 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:17 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:17 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:17 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:17 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:17 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:17 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 08:23:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:40 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:54 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:54 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:54 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:54 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:54 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:54 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:54 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:54 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:54 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:36:54 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:37:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:37:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:37:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:37:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:37:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:37:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:37:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:37:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:37:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:37:23 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 57
+[16-Jun-2025 10:45:22 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:45:22 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:45:22 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:45:22 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:45:22 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:45:22 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:45:22 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:45:22 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:45:22 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:45:22 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:46:24 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:46:24 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:46:24 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:46:24 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:46:24 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:46:24 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:46:24 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:46:24 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:46:24 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:46:24 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 10:56:19 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?AND DATE(v.data_cadastro) BETWEEN ? AND ? ORDER BY v.id DESC' at line 16 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:87
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(87): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 87
+[16-Jun-2025 10:56:46 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?AND DATE(v.data_cadastro) BETWEEN ? AND ? ORDER BY v.id DESC' at line 16 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:87
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(87): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 87
+[16-Jun-2025 10:56:56 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.nome' in 'where clause' in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:87
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(87): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 87
+[16-Jun-2025 10:57:08 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.nome' in 'where clause' in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:87
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(87): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 87
+[16-Jun-2025 10:57:45 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?AND DATE(v.data_cadastro) BETWEEN ? AND ? ORDER BY v.id DESC' at line 16 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:87
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(87): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 87
+[16-Jun-2025 11:22:15 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.nome' in 'where clause' in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:87
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(87): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 87
+[16-Jun-2025 11:23:03 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.nome' in 'where clause' in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:87
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(87): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 87
+[16-Jun-2025 11:24:41 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.nome' in 'where clause' in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:88
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(88): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 88
+[16-Jun-2025 11:31:39 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.nome' in 'where clause' in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:88
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(88): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 88
+[16-Jun-2025 11:34:43 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.nome' in 'where clause' in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:88
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(88): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 88
+[16-Jun-2025 11:37:19 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?AND DATE(v.data_cadastro) BETWEEN ? AND ? ORDER BY v.id DESC' at line 19 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:91
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(91): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 91
+[16-Jun-2025 11:38:29 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?AND DATE(v.data_cadastro) BETWEEN ? AND ? ORDER BY v.id DESC' at line 19 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:91
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(91): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 91
+[16-Jun-2025 11:44:32 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?AND DATE(v.data_cadastro) BETWEEN ? AND ? ORDER BY v.id DESC' at line 19 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:91
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(91): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 91
+[16-Jun-2025 11:45:47 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?AND DATE(v.data_cadastro) BETWEEN ? AND ? ORDER BY v.id DESC' at line 19 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:91
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(91): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 91
+[16-Jun-2025 11:48:06 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?AND DATE(v.data_cadastro) >= ? ORDER BY v.id DESC' at line 19 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:91
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(91): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 91
+[16-Jun-2025 11:49:25 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?AND DATE(v.data_cadastro) BETWEEN ? AND ? ORDER BY v.id DESC' at line 19 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:91
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(91): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 91
+[16-Jun-2025 11:50:13 America/Fortaleza] PHP Warning:  Undefined array key "data_saida" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 73
+[16-Jun-2025 11:50:13 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?AND DATE(v.data_cadastro) BETWEEN '2025-06-12' AND '' ORDER BY v.id DESC' at line 19 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:89
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(89): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 89
+[16-Jun-2025 11:50:30 America/Fortaleza] PHP Warning:  Undefined array key "data_saida" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 73
+[16-Jun-2025 11:50:30 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?AND DATE(v.data_cadastro) BETWEEN '2025-06-12' AND '' ORDER BY v.id DESC' at line 19 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:89
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(89): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 89
+[16-Jun-2025 11:50:35 America/Fortaleza] PHP Warning:  Undefined array key "data_saida" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 73
+[16-Jun-2025 11:50:37 America/Fortaleza] PHP Warning:  Undefined array key "data_saida" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 73
+[16-Jun-2025 11:51:04 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?AND DATE(v.data_cadastro) BETWEEN '2025-06-12' AND '2025-06-16' ORDER BY v.id D' at line 19 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:89
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(89): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 89
+[16-Jun-2025 11:52:19 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?AND DATE(v.data_cadastro) BETWEEN '2025-06-12' AND '2025-06-16' ORDER BY v.id D' at line 19 in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php:89
+Stack trace:
+#0 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php(89): mysqli->prepare('\r\n    SELECT\r\n\t...')
+#1 /home2/webdbs73/lavanderiarenovacao.com.br/sistema/index.php(169): include_once('/home2/webdbs73...')
+#2 {main}
+  thrown in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/vendas/listar_vendas.php on line 89
+[16-Jun-2025 12:01:29 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 12:01:29 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 12:01:29 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 12:01:29 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 12:01:29 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 12:01:29 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 12:01:29 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 12:01:29 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 12:01:29 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 12:01:29 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 12:01:29 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 12:01:29 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:23:28 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:23:28 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:23:28 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:23:28 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:23:28 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:23:28 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:23:28 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:23:28 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:23:28 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:23:28 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:23:28 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:23:28 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:25:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:25:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:25:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:25:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:25:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:25:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:25:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:25:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:25:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:25:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:25:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:25:44 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:29:14 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:29:14 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:29:14 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:29:14 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:29:14 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:29:14 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:29:14 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:29:14 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:29:14 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:29:14 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:29:14 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 13:29:14 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:45 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:45 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:45 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:45 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:45 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:45 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:45 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:45 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:45 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:45 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:45 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:45 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:47 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:47 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:47 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:47 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:47 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:47 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:47 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:47 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:47 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:47 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:47 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
+[16-Jun-2025 15:20:47 America/Fortaleza] PHP Warning:  Undefined array key "produto" in /home2/webdbs73/lavanderiarenovacao.com.br/sistema/modulos/home.php on line 59
