@@ -38,7 +38,8 @@ $stmt->execute();
 $result = $stmt->get_result();
 $cont = $result->num_rows;
 ?>
-<!-- Filtro -->
+<title>Home</title>
+
 <form method="GET" class="filtro">
     <div class="d-flex justify-content-center align-items-center mb-3">
         <div class="col-md-2 me-2">

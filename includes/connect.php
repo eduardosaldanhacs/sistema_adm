@@ -56,3 +56,21 @@ function sort_link($coluna, $label, $order, $dir)
     $query = http_build_query($params);
     return "<a style=\"color: white; text-decoration: none;\" href=\"?{$query}\">{$label} {$icon}</a>";
 }
+
+
+function encryptId($id) {
+    $chave = "minha_chave_secreta_2025"; // 16-32 caracteres
+    $iv = substr(hash('sha256', $chave), 0, 16); // IV fixo para consistência
+    return urlencode(openssl_encrypt($id, "AES-256-CBC", $chave, 0, $iv));
+}
+
+function decryptId($token) {
+    $chave = "minha_chave_secreta_2025";
+    $iv = substr(hash('sha256', $chave), 0, 16);
+    return openssl_decrypt(urldecode($token), "AES-256-CBC", $chave, 0, $iv);
+}
+
+function formataParaReais($valor) {
+    str_replace(".", ",", $valor);
+    return "R$ " . number_format($valor, 2, ',', '.');
+}

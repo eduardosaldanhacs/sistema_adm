@@ -6,8 +6,6 @@ if (!isset($_SESSION['usuario'])) {
     exit;
 }
 
-
-
 $data_inicio = $_GET['data_inicio'] ?? date('Y-m-01');
 $data_fim = $_GET['data_fim'] ?? date('Y-m-d');
 
@@ -20,147 +18,38 @@ $result = $stmt->get_result();
 $total_entradas = 0;
 $total_saidas = 0;
 ?>
-<!DOCTYPE html>
-<html lang="pt-br">
 
-<head>
-    <meta charset="UTF-8">
-    <title>Fluxo de Caixa</title>
-    <style>
-        .menu-item {
-            margin: 0 15px;
-            text-align: center;
-            color: black;
-            font-size: 14px;
-            cursor: pointer;
-            text-decoration: none;
-        }
 
-        .menu-item:hover {
-            opacity: 0.7;
-        }
 
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: rgb(251, 250, 250);
-            padding: 20px;
-        }
-
-        .menu {
-            display: flex;
-            justify-content: center;
-            background-color: rgb(248, 245, 245);
-            padding: 10px;
-        }
-
-        .filtros div input,
-        .filtros div select {
-            padding: 6px;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-            margin-right: 5px;
-        }
-
-        .menu-item img {
-            width: 40px;
-            height: 40px;
-            display: block;
-            margin: 0 auto 5px auto;
-        }
-
-        body {
-            font-family: Arial;
-            background: #f5f5f5;
-            padding: 20px;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            background: white;
-            margin-top: 15px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-        }
-
-        th,
-        td {
-            padding: 10px;
-            border: 1px solid #ccc;
-            text-align: left;
-        }
-
-        th {
-            background: #007bff;
-            color: white;
-        }
-
-        .entrada {
-            color: green;
-        }
-
-        .saida {
-            color: red;
-        }
-
-        .filtros,
-        .totais {
-            margin-top: 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .totais span {
-            font-size: 16px;
-            font-weight: bold;
-        }
-
-        .btn {
-            padding: 8px 12px;
-            background: #28a745;
-            color: white;
-            text-decoration: none;
-            border-radius: 4px;
-        }
-
-        .btn-editar {
-            background-color: #28a745 !important;
-            color: white;
-        }
-
-        .btn-editar:hover {
-            background-color: #218838 !important;
-        }
-
-        .btn-excluir {
-            background-color: #dc3545 !important;
-            color: white;
-        }
-
-        .btn-excluir:hover {
-            background-color: #b02a37 !important;
-        }
-        input {
-            color: grey;
-        }
-    </style>
-</head>
-
-<body>
+<title>Fluxo de Caixa</title>
+<div class="top-bar bg-black2 text-white p-3">
     <h2 style="text-align: center;">Fluxo de Caixa</h2>
     <form method="GET" class="filtros">
-        <div>
-            De: <input type="date" name="data_inicio" value="<?= $data_inicio ?>">
-            Até: <input type="date" name="data_fim" value="<?= $data_fim ?>">
-            <button type="submit" class="btn" style="background-color: #ffc107; color: black; border: none;">🔍 Filtrar</button>
-            <a class="btn" href="inserir_fluxo_manual">Lançar Movimento</a>
-            <a href="modulos/caixa/exportar_fluxo_excel.php" class="btn" style="background-color: green; color: white;">Exportar Excel</a>
+        <div class="row align-items-center justify-content-center">
+            <div class="col-10">
+                <div class="row justify-content-center align-items-center">
+                    <div class="col-3">
+                        <label for="">De:</label>
+                        <input type="date" name="data_inicio" class="form-control" value="<?= $data_inicio ?>">
+                    </div>
+                    <div class="col-3">
+                        <label for="">Até: </label>
+                        <input type="date" name="data_fim" class="form-control" value="<?= $data_fim ?>">
+                    </div>
+                    <div class="button-group text-center mt-2">
+                        <button type="submit" class="btn btn-orange text-light"><i class="fa-solid fa-magnifying-glass"></i> Filtrar</button>
+                        <a class="btn btn-success text-light" href="inserir_fluxo_manual"><i class="fa-solid fa-plus"></i> Lançar Movimento</a>
+                        <a href="modulos/caixa/exportar_fluxo_excel.php" class="btn btn-primary text-light"><i class="fa-solid fa-file-lines"></i> Excel</a>
+                    </div>
+                </div>
+            </div>
         </div>
     </form>
+</div>
 
-    <table>
-        <thead>
+<div class="container-fluid">
+    <table class="table table-light table-striped table-bordered border-dark align-middle">
+        <thead class="table-dark table-bordered border-dark">
             <tr>
                 <th>Data</th>
                 <th>Tipo</th>
@@ -184,7 +73,7 @@ $total_saidas = 0;
                     <td><?= ucfirst($row['origem']) ?></td>
                     <td><?= htmlspecialchars($row['descricao']) ?></td>
                     <td class="<?= $row['tipo'] ?>">R$ <?= number_format($row['valor'], 2, ',', '.') ?></td>
-
+    
                     <td style="display: flex; align-items:center; justify-content: center;">
                         <form action="<?= SITE ?>editar_fluxo" method="GET" style="margin-right: 10px;">
                             <input type="hidden" name="id" value="<?= $row['id'] ?>">
@@ -199,15 +88,12 @@ $total_saidas = 0;
             <?php endwhile; ?>
         </tbody>
     </table>
+</div>
 
-    <div class="totais">
-        <span>Total de Entradas: <strong class="entrada">R$ <?= number_format($total_entradas, 2, ',', '.') ?></strong></span>
-        <span>Total de Saídas: <strong class="saida">R$ <?= number_format($total_saidas, 2, ',', '.') ?></strong></span>
-        <span>Saldo: <strong style="color: <?= ($total_entradas - $total_saidas >= 0 ? 'green' : 'red') ?>">
-                R$ <?= number_format($total_entradas - $total_saidas, 2, ',', '.') ?>
-            </strong></span>
-    </div>
-
-</body>
-
-</html>
+<div class="totais">
+    <span>Total de Entradas: <strong class="entrada">R$ <?= number_format($total_entradas, 2, ',', '.') ?></strong></span>
+    <span>Total de Saídas: <strong class="saida">R$ <?= number_format($total_saidas, 2, ',', '.') ?></strong></span>
+    <span>Saldo: <strong style="color: <?= ($total_entradas - $total_saidas >= 0 ? 'green' : 'red') ?>">
+            R$ <?= number_format($total_entradas - $total_saidas, 2, ',', '.') ?>
+        </strong></span>
+</div>

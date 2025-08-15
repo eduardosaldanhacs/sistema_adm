@@ -1,14 +1,4 @@
 <?php
-// logout no sistema
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
-if (!isset($_SESSION['usuario'])) {
-    header("Location: login.php");
-    exit;
-}
-
-
 
 
 // Inicializa filtros e parâmetros
@@ -102,230 +92,75 @@ if (!empty($valor)) {
 
 $stmt->execute();
 $result = $stmt->get_result();
-
-function formatarKg($kgs)
-{
-    return array_map(function ($kg) {
-        return number_format($kg, 2, ',', '.');
-    }, $kgs);
-}
-
-
 ?>
-
-
-<!DOCTYPE html>
-<html lang="pt-br">
-
-<head>
-    <meta charset="UTF-8">
-    <title>Listagem de Vendas</title>
-    <style>
-        .btn {
-            padding: 6px 12px;
-            border: none;
-            border-radius: 4px;
-            cursor: pointer;
-            color: white;
-            font-size: 14px;
-            text-decoration: none;
-        }
-
-        .btn:hover {
-            opacity: 0.9;
-        }
-
-
-        .menu-item {
-            margin: 0 15px;
-            text-align: center;
-            color: black;
-            font-size: 14px;
-            cursor: pointer;
-            text-decoration: none;
-        }
-
-        .menu-item:hover {
-            opacity: 0.7;
-        }
-
-
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: rgb(251, 250, 250);
-        }
-
-        .menu {
-            display: flex;
-            justify-content: center;
-            background-color: rgb(248, 245, 245);
-            padding: 10px;
-        }
-
-        .menu-item {
-            margin: 0 15px;
-            text-align: center;
-            color: black;
-            font-size: 14px;
-            cursor: pointer;
-        }
-
-        .menu-item img {
-            width: 40px;
-            height: 40px;
-            display: block;
-            margin: 0 auto 5px auto;
-        }
-
-        .menu-item:hover {
-            opacity: 0.7;
-        }
-
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #f7f7f7;
-            padding: 20px;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            background: white;
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-        }
-
-        th,
-        td {
-            padding: 12px;
-            text-align: left;
-            border-bottom: 1px solid #ddd;
-        }
-
-        th {
-            background-color: #007bff;
-            color: white;
-        }
-
-        tr:hover {
-            opacity: 0.8;
-        }
-
-        .btn {
-            padding: 6px 12px;
-            margin-right: 5px;
-            border: none;
-            border-radius: 4px;
-            cursor: pointer;
-            color: white;
-            text-decoration: none;
-            font-size: 14px;
-        }
-
-        .editar {
-            background-color: #28a745;
-            padding: 0;
-            width: 100px;
-            height: 28px;
-        }
-
-        .excluir {
-            background-color: #dc3545;
-            padding: 0;
-            width: 100px;
-            height: 28px;
-        }
-
-        .imprmir {
-            padding: 0;
-            width: 100px;
-            height: 28px;
-        }
-
-        tr td {
-            text-align: center;
-        }
-
-        tr th {
-            text-align: center;
-        }
-
-        #form-vendas input {
-            text-transform: uppercase;
-            padding: 6px;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-        }
-
-        .verde {
-            background-color: #94ffad;
-        }
-    </style>
-</head>
-
-<body>
-
+<title>Listagem de Vendas</title>
+<div class="top-bar bg-black2 text-white p-3">
     <h2 style="text-align: center;">Listagem de Vendas</h2>
+    <!-- Formulário centralizado com filtro e exportação -->
+    <form method="GET" onsubmit="return prepararEnvioFiltro()" class="filtro" id="form-vendas">
+        <div class="row align-items-center justify-content-center">
+            <div class="col-10">
+                <div class="row justify-content-center align-items-center">
+                    <div class="col-4">
+                        <label for="">Cliente:</label>
+                        <input type="text" name="nome" placeholder="Nome do cliente" class="form-control" value="<?= htmlspecialchars($_GET['nome'] ?? '') ?>">
+                    </div>
+                    <div class="col-4">
+                        <label for="">Produto: </label>
+                        <input type="text" name="produto" placeholder="Produto" class="form-control" value="<?= htmlspecialchars($_GET['produto'] ?? '') ?>">
+                    </div>
+                    <div class="col-2">
+                        <label for="">De:</label>
+                        <input type="date" name="data_inicial" class="form-control" value="<?= htmlspecialchars($_GET['data_inicial'] ?? '') ?>">
+                    </div>
+                    <div class="col-2">
+                        <label for="">Até:</label>
+                        <input type="date" name="data_final" class="form-control" value="<?= htmlspecialchars($_GET['data_final'] ?? '') ?>">
+                    </div>
+                    <div class="button-group text-center mt-2">
+                        <button type="submit" class="btn btn-orange text-light"><i class="fa-solid fa-magnifying-glass"></i> Filtrar</button>
 
-    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                        <a href="modulos/vendas/exportar_vendas_excel.php" class="btn btn-primary text-light"><i class="fa-solid fa-file-lines"></i> Excel</a>
 
+                        <a href="cadastro_vendas" class="btn btn-success text-light"><i class="fa-solid fa-plus"></i>Nova Venda</a>
+                    </div>
+                    <input type="hidden" id="valor" name="valor" class="form-control" value="<?= htmlspecialchars($_GET['valor'] ?? '') ?>">
+                </div>
+            </div>
+        </div>
+</div>
+</form>
+</div>
 
-
-        <!-- Formulário centralizado com filtro e exportação -->
-        <form method="GET" onsubmit="return prepararEnvioFiltro()" style="display: flex; align-items: center; gap: 10px;" id="form-vendas">
-            <input type="text" name="nome" placeholder="Nome do cliente" value="<?= htmlspecialchars($_GET['nome'] ?? '') ?>">
-            <input type="text" name="produto" placeholder="Produto" value="<?= htmlspecialchars($_GET['produto'] ?? '') ?>">
-            <input type="hidden" id="valor" name="valor" value="<?= htmlspecialchars($_GET['valor'] ?? '') ?>">
-            <label for="">De:</label>
-            <input type="date" name="data_inicial" value="<?= htmlspecialchars($_GET['data_inicial'] ?? '') ?>">
-            <label for="">Até:</label>
-            <input type="date" name="data_final" value="<?= htmlspecialchars($_GET['data_final'] ?? '') ?>">
-
-
-            <button type="submit" class="btn" style="background-color: #ffc107; color: black;">🔍 Filtrar</button>
-
-            <!-- Botão Exportar Excel -->
-            <a href="<?= SITE ?>modulos/vendas/exportar_vendas_excel.php" class="btn" style="background-color: green; color: white;">Exportar Excel</a>
-
-            <!-- Botão Nova Venda à direita -->
-            <a href="cadastro_vendas" class="btn" style="background-color: #007bff; color: white; text-decoration: none;">Nova Venda</a>
-        </form>
-    </div>
-
-
-
-    <table>
-        <thead>
+<div class="container-fluid">
+    <table class="table table-light table-striped table-bordered border-dark align-middle">
+        <thead class="table-dark table-bordered border-dark">
             <tr>
-                <th>Data</th>
-                <th>Nome</th>
-                <th>Produto(s)</th>
-                <th>Peso</th>
-                <th>Qtd</th>
-                <th>Valor</th>
-                <th>Tipo</th>
-                <th>Colaborador</th>
-                <th>Status</th>
-                <th>Ações</th>
+                <th scope="col">Data</th>
+                <th scope="col">Nome</th>
+                <th scope="col">Produto(s)</th>
+                <th scope="col">Peso</th>
+                <th scope="col">Qtd</th>
+                <th scope="col">Valor</th>
+                <th scope="col">Tipo</th>
+                <th scope="col">Colaborador</th>
+                <th scope="col">Status</th>
+                <th scope="col">Ações</th>
             </tr>
         </thead>
         <tbody>
             <?php if ($result && $result->num_rows > 0): ?>
                 <?php while ($row = $result->fetch_assoc()): ?>
                     <?php
-                    $buscar_produtos = $conn->prepare("SELECT p.nome, p.tipo, iv.kg, iv.quantidade, iv.valor 
-                        FROM itens_venda iv 
-                        INNER JOIN produtos p ON p.id = iv.produto_id 
-                        WHERE iv.vendas_id = ?");
+                    $buscar_produtos = $conn->prepare("SELECT p.nome, p.tipo, iv.kg, iv.quantidade, iv.valor
+                            FROM itens_venda iv
+                            INNER JOIN produtos p ON p.id = iv.produto_id
+                            WHERE iv.vendas_id = ?");
                     $buscar_produtos->bind_param("i", $row['id']);
                     $buscar_produtos->execute();
                     $result_produtos = $buscar_produtos->get_result();
                     $produtos = $result_produtos->fetch_all(MYSQLI_ASSOC);
                     $desconto = $row['desconto'] ?? 0;
-
                     $nomes = $kgs = $quantidades = $valores = $tipos = [];
                     $total_venda = 0;
                     foreach ($produtos as $produto) {
@@ -334,20 +169,18 @@ function formatarKg($kgs)
                         $kgs[] = htmlspecialchars($produto['kg']);
                         $quantidades[] = htmlspecialchars($produto['quantidade']);
                         $valores[] = 'R$ ' . number_format($produto['valor'], 2, ',', '.');
-
                         $total_venda += ($produto['valor']);
                     }
                     ?>
                     <tr <?= $row['status'] == 'Pago' ? 'class="verde"' : '' ?>>
                         <td><?= date('d/m/Y', strtotime($row['data_cadastro'])) ?></td>
                         <td><?= htmlspecialchars($row['cliente']) ?></td>
-                        <td><?= implode('<br><br>', $nomes) ?></td>
+                        <td><?= implode('<br>', $nomes) ?></td>
                         <td>
                             <?php
                             $itens = [];
                             foreach ($tipos as $i => $tipo) {
                                 $valor = $kgs[$i] ?? '0,00';
-
                                 if (str_contains(strtolower($tipo), 'ml')) {
                                     $itens[] = str_replace('.', ',', $valor) . ' ml';
                                 } elseif (str_contains(strtolower($tipo), 'diversos')) {
@@ -358,34 +191,34 @@ function formatarKg($kgs)
                                     $itens[] = '---';
                                 }
                             }
-
-                            echo implode('<br><br>', $itens);
+                            echo implode('<br>', $itens);
                             ?>
                         </td>
-
-                        <td><?= implode('<br><br>', $quantidades) ?></td>
-                        <td><?= implode('<br><br>', $valores) ?></td>
+                        <td><?= implode('<br>', $quantidades) ?></td>
+                        <td><?= implode('<br>', $valores) ?></td>
                         <td><?= htmlspecialchars($row['tipo_pagamento']) ?></td>
                         <td><?= ($row['colaborador']) ?></td>
                         <td><?= htmlspecialchars($row['status']) ?></td>
                         <!-- <td><?= htmlspecialchars($row['descricao']) ?></td> -->
-                        <td style="display: flex; flex-direction: column; gap: 4px; align-items: center;">
-                            <form action="<?= SITE ?>modulos/vendas/recibo.php" method="POST" target="_blank">
-                                <input type="hidden" name="id" value="<?= $row['id'] ?>">
-                                <button type="submit" class="btn imprimir" style="background-color: #17a2b8; color: white;">🖨️ Imprimir</button>
-                            </form>
-                            <form action="editar_venda" method="POST">
-                                <input type="hidden" name="id" value="<?= $row['id'] ?>">
-                                <button type="submit" class="btn editar">✏️ Editar</button>
-                            </form>
-                            <form action="excluir_venda" method="POST">
-                                <input type="hidden" name="id" value="<?= $row['id'] ?>">
-                                <button type="submit" class="btn excluir" onclick="return confirm('Tem certeza que deseja excluir esta venda?')">🗑️Excluir</button>
-                            </form>
+                        <td>
+                            <div class="d-flex justify-content-center align-items-center gap-1">
+                                <form action="<?= SITE ?>modulos/vendas/recibo.php" method="POST" target="_blank">
+                                    <input type="hidden" name="id" value="<?= $row['id'] ?>">
+                                    <button type="submit" class="btn btn-success"><i class="fa-solid fa-print text-white"></i></button>
+                                </form>
+                                <form action="editar_venda" method="POST">
+                                    <input type="hidden" name="id" value="<?= $row['id'] ?>">
+                                    <button type="submit" class="btn btn-primary"><i class="fa-solid fa-pen-to-square text-white"></i></button>
+                                </form>
+                                <form action="excluir_venda" method="POST">
+                                    <input type="hidden" name="id" value="<?= $row['id'] ?>">
+                                    <button type="submit" class="btn btn-danger" onclick="return confirm('Tem certeza que deseja excluir esta venda?')"><i class="fa-solid fa-trash-can text-white"></i></button>
+                                </form>
+                            </div>
                         </td>
                     </tr>
                     <tr>
-                        <td colspan="10" style="text-align: right; font-weight: bold; background-color: #f9f9f9;">
+                        <td colspan="12" class="orange-line">
                             Total da venda: R$ <?= number_format($total_venda, 2, ',', '.') ?>
                             <? if ($desconto) { ?>
                                 | Total desconto: <?= ($desconto) ?>%
@@ -393,53 +226,47 @@ function formatarKg($kgs)
                                 $desconto = (100 - $desconto);
                                 $desconto = ($desconto / 100);
                                 ?>
-                                | Total a pagar: R$ <?= number_format($total_venda * $desconto, 2, ',', '.' ) ?>
+                                | Total a pagar: R$ <?= number_format($total_venda * $desconto, 2, ',', '.') ?>
                             <? } ?>
                         </td>
                     </tr>
                 <?php endwhile; ?>
             <?php else: ?>
                 <tr>
-                    <td colspan="10">Nenhuma venda encontrada.</td>
+                    <td>Nenhuma venda encontrada.</td>
                 </tr>
             <?php endif; ?>
         </tbody>
     </table>
+</div>
 
 
-    <script>
-        function formatarMoeda(valor) {
-            valor = valor.replace(/\D/g, "");
-            valor = (valor / 100).toFixed(2) + '';
-            valor = valor.replace(".", ",");
-            valor = valor.replace(/(\d)(?=(\d{3})+(?!\d))/g, "$1.");
-            return "R$ " + valor;
-        }
+<script>
+    function formatarMoeda(valor) {
+        valor = valor.replace(/\D/g, "");
+        valor = (valor / 100).toFixed(2) + '';
+        valor = valor.replace(".", ",");
+        valor = valor.replace(/(\d)(?=(\d{3})+(?!\d))/g, "$1.");
+        return "R$ " + valor;
+    }
 
-        document.getElementById('valorFormatado').addEventListener('input', function() {
-            let campo = this;
-            let valorNumerico = campo.value.replace(/\D/g, '');
-            campo.value = formatarMoeda(valorNumerico);
-        });
+    document.getElementById('valorFormatado').addEventListener('input', function() {
+        let campo = this;
+        let valorNumerico = campo.value.replace(/\D/g, '');
+        campo.value = formatarMoeda(valorNumerico);
+    });
 
-        // Limpar o valor formatado antes de enviar
-        function prepararEnvioFiltro() {
-            const valorFormatado = document.getElementById("valorFormatado").value;
-            const valorNumerico = valorFormatado
-                .replace("R$", "")
-                .replace(/\./g, "")
-                .replace(",", ".")
-                .trim();
+    // Limpar o valor formatado antes de enviar
+    function prepararEnvioFiltro() {
+        const valorFormatado = document.getElementById("valorFormatado").value;
+        const valorNumerico = valorFormatado
+            .replace("R$", "")
+            .replace(/\./g, "")
+            .replace(",", ".")
+            .trim();
 
-            document.getElementById("valor").value = valorNumerico;
+        document.getElementById("valor").value = valorNumerico;
 
-            return true;
-        }
-    </script>
-
-
-
-
-</body>
-
-</html>
+        return true;
+    }
+</script>

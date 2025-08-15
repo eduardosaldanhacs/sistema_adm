@@ -63,87 +63,10 @@ $result = $conn->query($sql);
 
 <head>
     <meta charset="UTF-8">
-    <title>Sistema - Menu</title>
-    <style>
-        .menu-item {
-            margin: 0 15px;
-            text-align: center;
-            color: #3a3a3a;
-            font-size: 14px;
-            cursor: pointer;
-            text-decoration: none;
-        }
 
-        .menu-item:hover {
-            opacity: 0.7;
-        }
-
-        body {
-            margin: 0;
-            font-family: Lato, sans-serif;
-            background: rgb(251, 250, 250);
-            padding: 20px;
-        }
-
-        .menu {
-            display: flex;
-            justify-content: center;
-            padding: 20px 10px;
-        }
-
-        .menu-item {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            font-weight: 700;
-        }
-
-        .menu-item i {
-            font-size: 24px;
-            margin-bottom: 6px;
-            color: #ff6200;
-        }
-
-        form.filtro {
-            margin-top: 30px;
-            text-align: center;
-        }
-
-        form.filtro select,
-        form.filtro button,
-        form.filtro input {
-            padding: 6px;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-            color: grey;
-        }
-
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            background: white;
-            margin-top: 20px;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-        }
-
-        tr th,
-        tr td {
-            padding: 12px;
-            text-align: center !important;
-            border-bottom: 1px solid #ddd;
-        }
-
-        th {
-            background-color: #007bff;
-            color: white;
-        }
-    </style>
 </head>
 
-<body>
-
+<body class="bg-light">
     <?php
     $paginas = $_SESSION['paginas'] ?? []; // Páginas permitidas para o usuário logado
     $paginas = explode(',', $paginas);

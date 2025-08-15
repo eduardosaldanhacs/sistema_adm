@@ -1,4 +1,4 @@
- <div class="menu">
+ <div class="menu bg-black2 pt-5">
      <div class="d-flex">
          <a href="<?= SITE ?>home" class="menu-item">
              <i class="fa-solid fa-house" alt="Página Inicial"></i>
