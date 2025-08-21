@@ -27,8 +27,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 
 
-<title>Cadastro de Clientes</title>
-<div class="container">
+<title><?= $title ?></title>
+<div class="container py-3">
     <div class="py-2">
         <h4 class="text-center text-uppercase fw-normal"><?= $title ?></h4>
     </div>

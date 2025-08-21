@@ -1,6 +1,4 @@
 <?php
-
-
 // Inicializa filtros e parâmetros
 $filtros = [];
 $params = [];
@@ -76,7 +74,6 @@ if (!empty($_GET['data_inicial']) && !empty($_GET['data_final'])) {
 
 
 $sql .= " ORDER BY v.id DESC";
-// Prepara e executa a consulta
 $stmt = $conn->prepare($sql);
 
 if (!empty($params)) {
@@ -149,9 +146,9 @@ $result = $stmt->get_result();
             </tr>
         </thead>
         <tbody>
+            <!-- Buscar todos os produtos de uma venda -->
             <?php if ($result && $result->num_rows > 0): ?>
-                <?php while ($row = $result->fetch_assoc()): ?>
-                    <?php
+                <?php while ($row = $result->fetch_assoc()): 
                     $buscar_produtos = $conn->prepare("SELECT p.nome, p.tipo, iv.kg, iv.quantidade, iv.valor
                             FROM itens_venda iv
                             INNER JOIN produtos p ON p.id = iv.produto_id
@@ -199,7 +196,6 @@ $result = $stmt->get_result();
                         <td><?= htmlspecialchars($row['tipo_pagamento']) ?></td>
                         <td><?= ($row['colaborador']) ?></td>
                         <td><?= htmlspecialchars($row['status']) ?></td>
-                        <!-- <td><?= htmlspecialchars($row['descricao']) ?></td> -->
                         <td>
                             <div class="d-flex justify-content-center align-items-center gap-1">
                                 <form action="<?= SITE ?>modulos/vendas/recibo.php" method="POST" target="_blank">
@@ -242,31 +238,9 @@ $result = $stmt->get_result();
 
 
 <script>
-    function formatarMoeda(valor) {
-        valor = valor.replace(/\D/g, "");
-        valor = (valor / 100).toFixed(2) + '';
-        valor = valor.replace(".", ",");
-        valor = valor.replace(/(\d)(?=(\d{3})+(?!\d))/g, "$1.");
-        return "R$ " + valor;
-    }
-
     document.getElementById('valorFormatado').addEventListener('input', function() {
         let campo = this;
         let valorNumerico = campo.value.replace(/\D/g, '');
         campo.value = formatarMoeda(valorNumerico);
     });
-
-    // Limpar o valor formatado antes de enviar
-    function prepararEnvioFiltro() {
-        const valorFormatado = document.getElementById("valorFormatado").value;
-        const valorNumerico = valorFormatado
-            .replace("R$", "")
-            .replace(/\./g, "")
-            .replace(",", ".")
-            .trim();
-
-        document.getElementById("valor").value = valorNumerico;
-
-        return true;
-    }
 </script>

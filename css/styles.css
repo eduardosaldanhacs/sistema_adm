@@ -120,3 +120,8 @@ tr {
 .vermelho {
     background-color: #ff6868 !important;
 }
+
+
+.hidden {
+    display: none;
+}

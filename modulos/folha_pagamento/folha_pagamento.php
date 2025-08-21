@@ -1,6 +1,4 @@
 <?php
-
-
 // logout no sistema
 if (!isset($_SESSION['usuario'])) {
     header("Location: login.php");
@@ -38,152 +36,107 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 ?>
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <title>Folha de Pagamento</title>
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
-    <style>
-        .menu-item {
-            margin: 0 15px;
-            text-align: center;
-            color: black;
-            font-size: 14px;
-            cursor: pointer;
-            text-decoration: none;
-        }
-
-        .menu-item:hover {
-            opacity: 0.7;
-        }
-
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: rgb(251, 250, 250);
-            padding: 20px;
-        }
-
-        .menu {
-            display: flex;
-            justify-content: center;
-            background-color: rgb(248, 245, 245);
-            padding: 10px;
-        }
-
-        .menu-item img {
-            width: 40px;
-            height: 40px;
-            display: block;
-            margin: 0 auto 5px auto;
-        }
-
-
-        body { font-family: Arial; background: #f2f2f2; padding: 20px; }
-        form { background: white; padding: 20px; border-radius: 8px; max-width: 700px; margin: auto; box-shadow: 0 0 10px #ccc; }
-        label { display: block; margin-top: 10px; font-weight: bold; }
-        input, select, textarea { width: 100%; padding: 8px; margin-top: 5px; }
-        textarea { height: 100px; }
-        button { margin-top: 15px; background: #28a745; color: white; border: none; padding: 10px; cursor: pointer; font-size: 16px; }
-        button:hover { background: #218838; }
-    </style>
-    <script>
-        $(document).ready(function(){
-            $('#cpf').mask('000.000.000-00');
-            $('#cep').mask('00000-000');
-            $('#telefone').mask('(00) 00000-0000');
-            $('.reais').mask('R$ 000.000.000,00', {reverse: true});
-
-            $('#cep').on('blur', function() {
-                var cep = $(this).val().replace(/\D/g, '');
-                if (cep.length === 8) {
-                    $.getJSON(`https://viacep.com.br/ws/${cep}/json/`, function(data) {
-                        if (!data.erro) {
-                            $('#endereco').val(data.logradouro);
-                            $('#bairro').val(data.bairro);
-                        }
-                    });
-                }
-            });
+<title>Folha de Pagamento</title>
+<script>
+    $(document).ready(function() {
+        $('#cpf').mask('000.000.000-00');
+        $('#cep').mask('00000-000');
+        $('#telefone').mask('(00) 00000-0000');
+        $('.reais').mask('R$ 000.000.000,00', {
+            reverse: true
         });
-    </script>
-</head>
-<body>
 
-<h2 style="text-align:center;">Cadastro de Folha de Pagamento</h2>
+        $('#cep').on('blur', function() {
+            var cep = $(this).val().replace(/\D/g, '');
+            if (cep.length === 8) {
+                $.getJSON(`https://viacep.com.br/ws/${cep}/json/`, function(data) {
+                    if (!data.erro) {
+                        $('#endereco').val(data.logradouro);
+                        $('#bairro').val(data.bairro);
+                    }
+                });
+            }
+        });
+    });
+</script>
 
-<form method="POST">
-    <label>Data do Cadastro:
-        <input type="date" name="data_cadastro" required>
-    </label>
-
-    <label>Nome do Funcionário:
-        <input type="text" name="nome_funcionario" required>
-    </label>
-
-    <label>CPF:
-        <input type="text" id="cpf" name="cpf" required>
-    </label>
-
-    <label>CEP:
-        <input type="text" id="cep" name="cep">
-    </label>
-
-    <label>Endereço:
-        <input type="text" id="endereco" name="endereco">
-    </label>
-
-    <label>Número:
-    <input type="text" id="numero" name="numero">
-</label>
-
-     <label>Complemento:
-        <input type="text" name="complemento">
-    </label>
-
-    <label>Bairro:
-        <input type="text" id="bairro" name="bairro">
-    </label>
-
-    <label>Telefone:
-        <input type="text" id="telefone" name="telefone">
-    </label>
-
-    <label>Função:
-        <input type="text" name="funcao">
-    </label>
-
-    <label>Passagem:
-        <input type="text" class="reais" name="passagem">
-    </label>
-
-    <label>Salário:
-        <input type="text" class="reais" name="salario" required>
-    </label>
-
-    <label>Bônus:
-        <input type="text" class="reais" name="bonus">
-    </label>
-
-    <label>Hora Extra:
-        <input type="text" class="reais" name="hora_extra">
-    </label>
-
-    <label>Status:
-        <select name="status">
-            <option value="Ativo">Ativo</option>
-            <option value="Inativo">Inativo</option>
-        </select>
-    </label>
-
-    <label>Observação:
-        <textarea name="observacao"></textarea>
-    </label>
-
-    <button type="submit">Salvar</button>
-</form>
-
-</body>
-</html>
+<div class="container py-3">
+    <div class="py-2">
+        <h4 class="text-center text-uppercase fw-normal">Cadastro de Folha de Pagamento</h4>
+    </div>
+    <form method="POST" class="row justify-content-center align-items-center">
+        <div class="col-md-8 border bg-dark text-white border-light shadow rounded p-3">
+            <div class="row justify-content-center align-items-center">
+                <div>
+                    <label class="form-label">Data do Cadastro: </label>
+                    <input type="date" class="form-control" name="data_cadastro" required>
+                </div>
+                <div>
+                    <label class="form-label">Nome do Funcionário: </label>
+                    <input type="text" class="form-control" name="nome_funcionario" required>
+                </div>
+                <div>
+                    <label class="form-label">CPF: </label>
+                    <input type="text" class="form-control" id="cpf" name="cpf" required>
+                </div>
+                <div class="col-md-5">
+                    <label class="form-label">CEP: </label>
+                    <input type="text" class="form-control" id="cep" name="cep">
+                </div>
+                <div class="col-md-7">
+                    <label class="form-label">Endereço: </label>
+                    <input type="text" class="form-control" id="endereco" name="endereco">
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label">Número: </label>
+                    <input type="text" class="form-control" id="numero" name="numero">
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label">Bairro: </label>
+                    <input type="text" class="form-control" id="bairro" name="bairro">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Complemento: </label>
+                    <input type="text" class="form-control" name="complemento">
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label">Telefone:</label>
+                    <input type="text" class="form-control" id="telefone" name="telefone">
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label">Função:</label>
+                    <input type="text" class="form-control" name="funcao">
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label">Passagem:</label>
+                    <input type="text" class="reais form-control" name="passagem">
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label">Salário:</label>
+                    <input type="text" class="reais form-control" name="salario" required>
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label">Bônus:</label>
+                    <input type="text" class="reais form-control" name="bonus">
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label">Hora Extra:</label>
+                    <input type="text" class="reais form-control" name="hora_extra">
+                </div>
+                <div>
+                    <label class="form-label">Status:</label>
+                    <select name="status" class="form-control">
+                        <option value="Ativo">Ativo</option>
+                        <option value="Inativo">Inativo</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="form-label">Observação:</label>
+                    <textarea name="observacao" class="form-control"></textarea>
+                </div>
+                <div>
+                    <button type="submit" class="btn btn-orange mt-3 w-100">Salvar</button>
+                </div>
+            </div>
+    </form>
+</div>

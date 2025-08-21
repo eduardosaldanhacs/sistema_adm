@@ -59,11 +59,11 @@ $totalPaginas = ceil($totalRegistros / $porPagina);
         <div class="col-12">
             <div class="row justify-content-between align-items-center">
                 <div class="col-4">
-                    <label>Empresa:</label>
+                    <label class="form-label">Empresa:</label>
                     <input type="text" name="empresa" class="form-control" value="<?= htmlspecialchars($filtroEmpresa) ?>">
                 </div>
                 <div class="col-2">
-                    <label>Status: </label>
+                    <label class="form-label">Status: </label>
                     <select name="status" class="form-select">
                         <option value="">Todos</option>
                         <option value="Pago" <?= $filtroStatus == 'Pago' ? 'selected' : '' ?>>Pago</option>
@@ -72,15 +72,15 @@ $totalPaginas = ceil($totalRegistros / $porPagina);
                     </select>
                 </div>
                 <div class="col-2">
-                    <label>Categoria: </label>
+                    <label class="form-label">Categoria: </label>
                     <input type="text" name="categoria" class="form-control" value="<?= htmlspecialchars($filtroCategoria) ?>">
                 </div>
                 <div class="col-2" title="Data de Vencimento (inicio)">
-                    <label>Dt. Venc. <span>(inicio): </span></label>
+                    <label class="form-label">Dt. Venc. <span>(inicio): </span></label>
                     <input type="date" name="data_ini" class="form-control" value="<?= $filtroDataIni ?>">
                 </div>
                 <div class="col-2" title="Data de Vencimento (fim)">
-                    <label>(fim): </label>
+                    <label class="form-label">(fim): </label>
                     <input type="date" name="data_fim" class="form-control" value="<?= $filtroDataFim ?>">
                 </div>
             </div>

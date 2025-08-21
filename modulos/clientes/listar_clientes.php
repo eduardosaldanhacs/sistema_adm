@@ -98,7 +98,9 @@ $result = $conn->query($sql);
 
 </style>
 <div class="top-bar bg-black2 text-white p-3">
-    <h2>Lista de Clientes</h2>
+    <div class="py-2">
+        <h2>Lista de Clientes</h2>
+    </div>
     <form method="GET" class="filtro">
         <div style="display: flex; align-items: center; gap: 10px; flex-direction:column">
             <div class="d-flex gap-2 align-items-center justify-content-center">
@@ -120,7 +122,7 @@ $result = $conn->query($sql);
                 <input type="date" name="data_fim" class="form-control" value="<?= htmlspecialchars($_GET['data_fim'] ?? '') ?>">
             </div>
 
-            <div>
+            <div class="button-group mt-2 text-center">
                 <button type="submit" class="btn btn-orange text-light">
                     <i class="fa-solid fa-magnifying-glass"></i> Filtrar
                 </button>

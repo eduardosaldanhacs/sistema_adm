@@ -64,365 +64,206 @@ function verificarCPF($cpf)
 
 ?>
 
-<!DOCTYPE html>
-<html lang="pt-br">
 
-<head>
-    <meta charset="UTF-8">
-    <title>Editar Venda</title>
-    <style>
-        .menu-item {
-            margin: 0 15px;
-            text-align: center;
-            color: black;
-            font-size: 14px;
-            cursor: pointer;
-            text-decoration: none;
-        }
+<title>Editar Venda</title>
 
-        .menu-item:hover {
-            opacity: 0.7;
-        }
-
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: rgb(251, 250, 250);
-            padding: 20px;
-        }
-
-        .menu {
-            display: flex;
-            justify-content: center;
-            background-color: rgb(248, 245, 245);
-            padding: 10px;
-        }
-
-        .menu-item img {
-            width: 40px;
-            height: 40px;
-            display: block;
-            margin: 0 auto 5px auto;
-        }
-
-        form {
-            max-width: 600px;
-            margin: 0 auto;
-            background: white;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-        }
-
-        label {
-            display: block;
-            margin-top: 10px;
-            font-weight: bold;
-        }
-
-        input,
-        select,
-        textarea {
-            width: 100%;
-            padding: 8px;
-            margin-top: 5px;
-            border-radius: 4px;
-            border: 1px solid #ccc;
-        }
-
-        button {
-            background-color: #007bff;
-            color: white;
-            border: none;
-            padding: 10px 20px;
-            border-radius: 4px;
-            margin-top: 20px;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background-color: #0056b3;
-        }
-
-        h2 {
-            text-align: center;
-        }
-
-        .produto-item,
-        .produto-item-edit {
-            margin-bottom: 20px;
-            padding: 15px;
-            background-color: #f0f8ff;
-            border-radius: 5px;
-            border: 1px solid #d3e0ea;
-        }
-
-        .produto-row,
-        .produto-row-edit {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 10px;
-            margin-bottom: 10px;
-        }
-
-        .produto-row div {
-            flex: 1;
-        }
-
-        .small-input {
-            width: 100px !important;
-        }
-
-        .hidden {
-            display: none;
-        }
-    </style>
-    <!-- Máscara de moeda -->
-    <script>
-        function buscarTipo(produtoId) {
-            const tipoContainer = document.getElementById("tipo_container");
-
-            if (produtoId === "") {
-                tipoContainer.style.display = "none";
-                document.getElementById("tipo_servico").innerHTML = '<option value="">Selecione</option>';
-                return;
-            }
-
-            const xhr = new XMLHttpRequest();
-            xhr.open("GET", "buscar_tipo_produto.php?id=" + produtoId, true);
-            xhr.onload = function() {
-                if (xhr.status === 200) {
-                    const dados = JSON.parse(xhr.responseText);
-                    const tipo = dados.tipo?.trim();
-
-                    if (tipo) {
-                        document.getElementById("tipo_servico").innerHTML = `<option value="${tipo}">${tipo}</option>`;
-                        tipoContainer.style.display = "block";
-                    } else {
-                        tipoContainer.style.display = "none";
-                    }
-                }
-            };
-            xhr.send();
-        }
-    </script>
-
-
-</head>
-
-<body>
-    <h2>Editar Venda</h2>
-
-    <form action="<?= SITE ?>modulos/vendas/atualizar_venda.php" method="POST">
-        <input type="hidden" name="id" value="<?= $venda['id'] ?>">
-        <!-- Nome do Cliente-->
-        <label for="tipo_documento">Tipo de Documento:</label>
-        <select id="tipo_documento" name="tipo_documento" style="margin-bottom: 10px;">
-            <option value="cpf" <?= verificarCPF($venda['documento']) ? 'selected' : '' ?>>CPF</option>
-            <option value="cnpj" <?= verificarCPF($venda['documento']) ? '' : 'selected' ?>>CNPJ</option>
-        </select>
-
-        <label for="documento_cliente">CPF/CNPJ:</label>
-        <div style="display: flex; align-items: center; gap: 10px;">
-            <input type="text" name="documento_cliente" id="documento_cliente" value="<?= $venda['documento'] ?>" autocomplete="off" required style="flex:1;">
-            <button type="button" onclick="abrirPopupCliente()" title="Cadastrar novo cliente" style="padding: 5px 10px; font-size: 20px;">+</button>
-        </div>
-
-        <div id="sugestoes" style="border:1px solid #ccc; display:none; position:absolute; background:#ffdbdb; z-index:1000; border-radius: 20px;"></div>
-        <input type="hidden" name="cliente_id" id="cliente_id">
-        <input type="hidden" name="cliente_antigo" id="cliente_antigo" value="<?= $venda['cliente_id'] ?>">
-        <div id="produtos-container-edit">
-            <?php $contador = 0; ?>
-            <?php while ($item = $itens_venda->fetch_assoc()): ?>
-                <div class="produto-item-edit" data-item-id="<?= $item['id'] ?>">
-                    <div class="produto-row-edit">
-                        <?php $contador++; ?>
-                        <div>
-                            <label>Produto:</label>
-                            <select name="produto[]" disabled style="width: 350px;" class="produto-select">
-                                <option value="">Selecione um produto</option>
+    <div class="container py-3">
+        <h2 style="text-center">Editar Venda</h2>
+        <form action="<?= SITE ?>modulos/vendas/atualizar_venda.php" method="POST" class="row justify-content-center align-items-center">
+            <input type="hidden" name="id" value="<?= $venda['id'] ?>">
+            <!-- Nome do Cliente-->
+            <label for="tipo_documento">Tipo de Documento:</label>
+            <select id="tipo_documento" name="tipo_documento" style="margin-bottom: 10px;">
+                <option value="cpf" <?= verificarCPF($venda['documento']) ? 'selected' : '' ?>>CPF</option>
+                <option value="cnpj" <?= verificarCPF($venda['documento']) ? '' : 'selected' ?>>CNPJ</option>
+            </select>
+            <label for="documento_cliente">CPF/CNPJ:</label>
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <input type="text" name="documento_cliente" id="documento_cliente" value="<?= $venda['documento'] ?>" autocomplete="off" required style="flex:1;">
+                <button type="button" onclick="abrirPopupCliente()" title="Cadastrar novo cliente" style="padding: 5px 10px; font-size: 20px;">+</button>
+            </div>
+            <div id="sugestoes" style="border:1px solid #ccc; display:none; position:absolute; background:#ffdbdb; z-index:1000; border-radius: 20px;"></div>
+            <input type="hidden" name="cliente_id" id="cliente_id">
+            <input type="hidden" name="cliente_antigo" id="cliente_antigo" value="<?= $venda['cliente_id'] ?>">
+            <div id="produtos-container-edit">
+                <?php $contador = 0; ?>
+                <?php while ($item = $itens_venda->fetch_assoc()): ?>
+                    <div class="produto-item-edit" data-item-id="<?= $item['id'] ?>">
+                        <div class="produto-row-edit">
+                            <?php $contador++; ?>
+                            <div>
+                                <label>Produto:</label>
+                                <select name="produto[]" disabled style="width: 350px;" class="produto-select">
+                                    <option value="">Selecione um produto</option>
+                                    <?php
+                                    $produtos->data_seek(0); // Resetar o ponteiro do resultado
+                                    while ($produto = $produtos->fetch_assoc()):
+                                        $texto = $produto['tipo'] ?
+                                            htmlspecialchars($produto['nome']) . " - " . htmlspecialchars($produto['tipo']) :
+                                            htmlspecialchars($produto['nome']);
+                                    ?>
+                                        <option value="<?= $produto['id'] ?>" <?= $produto['id'] == $item['produto_id'] ? 'selected' : '' ?> data-tipo="<?= htmlspecialchars($produto['tipo']) ?>" data-valor="<?= $produto['valor'] ?>">
+                                            <?= $texto ?>
+                                        </option>
+                                    <?php endwhile; ?>
+                                </select>
+                                <input type="hidden" name="produto[]" value="<?= $item['produto_id'] ?>">
+                            </div>
+                            <div>
                                 <?php
-                                $produtos->data_seek(0); // Resetar o ponteiro do resultado
-                                while ($produto = $produtos->fetch_assoc()):
-                                    $texto = $produto['tipo'] ?
-                                        htmlspecialchars($produto['nome']) . " - " . htmlspecialchars($produto['tipo']) :
-                                        htmlspecialchars($produto['nome']);
-                                ?>
-                                    <option value="<?= $produto['id'] ?>" <?= $produto['id'] == $item['produto_id'] ? 'selected' : '' ?> data-tipo="<?= htmlspecialchars($produto['tipo']) ?>" data-valor="<?= $produto['valor'] ?>">
-                                        <?= $texto ?>
-                                    </option>
-                                <?php endwhile; ?>
-                            </select>
-                            <input type="hidden" name="produto[]" value="<?= $item['produto_id'] ?>">
-                        </div>
-                        <div>
-                            <?php
-                            $item['tipo'] = strtolower($item['tipo'] ?? '');
-                            if (str_contains(strtolower($item['tipo']), 'ml') || str_contains(strtolower($item['tipo']), 'diversos') || str_contains(strtolower($item['tipo']), 'm²') || str_contains(strtolower($item['tipo']), 'm2') || str_contains(strtolower($item['tipo']), 'm2')) {
-                                if (str_contains(strtolower($item['tipo']), 'ml')) { ?>
-                                    <label>ML:</label>
-                                <? } else if (str_contains(strtolower($item['tipo']), 'm²') || str_contains(strtolower($item['tipo']), 'm2') || str_contains(strtolower($item['tipo']), 'm2')) { ?>
-                                    <label>M²:</label>
-                                <? } else { ?>
-                                    <label>KG:</label>
-                                <? }
-                                ?>
-                                <input type="text" disabled name="kg[]" class="campo-kg" oninput="formatarPeso(this)"
-                                    value="<?= htmlspecialchars($item['kg']) ?>" style="width: 100px;">
-                            <? } ?>
-                        </div>
-                    </div>
-
-                    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
-                        <div>
-                            <label>Quantidade:</label>
-                            <input type="number" disabled class="quantidade-input" name="quantidade[]" min="1" required
-                                value="<?= htmlspecialchars($item['quantidade']) ?>" oninput="calcularTotalProduto(this)" style="width: 100px;"
-                                style="width: 100px;">
-                        </div>
-                        <div>
-
-                            <label>Valor (R$):</label>
-                            <input type="text" disabled name="valor[]" class="small-input valor-input" onkeyup="mascaraMoeda(this)"
-                                required value="<?= number_format($item['valor'] * $item['quantidade'], 2, ',', '.') ?>" style="width: 100px;"
-                                style="width: 100px;">
-                        </div>
-                    </div>
-
-                    <button type="button" onclick="removerProduto(this)">Remover Produto</button>
-                </div>
-            <?php endwhile; ?>
-            <input type="hidden" name="contador" id="contador" value="<?= $contador ?>">
-        </div>
-        <!-- <div>
-            <h4>Adicionar Novo Produto</h4>
-            <div id="produtos-container" style="background-color: #d3f0ff;">
-                <div class="produto-item" style="margin-bottom: 20px; padding: 10px;">
-                    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
-                        <div style="width: 75%;">
-                            <label>Produto:</label>
-                            <select name="produto[]" class="produto-select">
-                                <option value="">Selecione um produto</option>
-                                <?php while ($row = $result->fetch_assoc()): ?>
-                                    <?php
-                                    $nome = htmlspecialchars($row['nome']);
-                                    $tipo = htmlspecialchars($row['tipo']);
-                                    $texto = $tipo ? "$nome - $tipo" : $nome;
+                                $item['tipo'] = strtolower($item['tipo'] ?? '');
+                                if (str_contains(strtolower($item['tipo']), 'ml') || str_contains(strtolower($item['tipo']), 'diversos') || str_contains(strtolower($item['tipo']), 'm²') || str_contains(strtolower($item['tipo']), 'm2') || str_contains(strtolower($item['tipo']), 'm2')) {
+                                    if (str_contains(strtolower($item['tipo']), 'ml')) { ?>
+                                        <label>ML:</label>
+                                    <? } else if (str_contains(strtolower($item['tipo']), 'm²') || str_contains(strtolower($item['tipo']), 'm2') || str_contains(strtolower($item['tipo']), 'm2')) { ?>
+                                        <label>M²:</label>
+                                    <? } else { ?>
+                                        <label>KG:</label>
+                                    <? }
                                     ?>
-                                    <option value="<?= $row['id'] ?>" data-valor="<?= $row['valor'] ?>" data-tipo="<?= $tipo ?>">
-                                        <?= $texto ?>
-                                    </option>
-
-                                <?php endwhile; ?>
-                            </select>
+                                    <input type="text" disabled name="kg[]" class="campo-kg" oninput="formatarPeso(this)"
+                                        value="<?= htmlspecialchars($item['kg']) ?>" style="width: 100px;">
+                                <? } ?>
+                            </div>
                         </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+                            <div>
+                                <label>Quantidade:</label>
+                                <input type="number" disabled class="quantidade-input" name="quantidade[]" min="1" required
+                                    value="<?= htmlspecialchars($item['quantidade']) ?>" oninput="calcularTotalProduto(this)" style="width: 100px;"
+                                    style="width: 100px;">
+                            </div>
+                            <div>
+                                <label>Valor (R$):</label>
+                                <input type="text" disabled name="valor[]" class="small-input valor-input" onkeyup="mascaraMoeda(this)"
+                                    required value="<?= number_format($item['valor'] * $item['quantidade'], 2, ',', '.') ?>" style="width: 100px;"
+                                    style="width: 100px;">
+                            </div>
+                        </div>
+                        <button type="button" onclick="removerProduto(this)">Remover Produto</button>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 10px;">
-                        <div>
-                            <label>Quantidade:</label>
-                            <input type="number" class="quantidade-input" name="quantidade[]" min="1" oninput="atualizarValorTotal(this)" style="width: 100px;">
+                <?php endwhile; ?>
+                <input type="hidden" name="contador" id="contador" value="<?= $contador ?>">
+            </div>
+            <!-- <div>
+                <h4>Adicionar Novo Produto</h4>
+                <div id="produtos-container" style="background-color: #d3f0ff;">
+                    <div class="produto-item" style="margin-bottom: 20px; padding: 10px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+                            <div style="width: 75%;">
+                                <label>Produto:</label>
+                                <select name="produto[]" class="produto-select">
+                                    <option value="">Selecione um produto</option>
+                                    <?php while ($row = $result->fetch_assoc()): ?>
+                                        <?php
+                                        $nome = htmlspecialchars($row['nome']);
+                                        $tipo = htmlspecialchars($row['tipo']);
+                                        $texto = $tipo ? "$nome - $tipo" : $nome;
+                                        ?>
+                                        <option value="<?= $row['id'] ?>" data-valor="<?= $row['valor'] ?>" data-tipo="<?= $tipo ?>">
+                                            <?= $texto ?>
+                                        </option>
+                                    <?php endwhile; ?>
+                                </select>
+                            </div>
                         </div>
-                        <div class="campo-kg hidden">
-                            <label>KG:</label>
-                            <input type="text" name="kg[]" oninput="atualizarValorTotal(this)" style="width: 100px;" value="0,00">
-                        </div>
-                        <div class="campo-ml hidden">
-                            <label>ML:</label>
-                            <input type="text" name="ml[]" oninput="atualizarValorTotal(this)" style="width: 100px;" value="0,00">
-                        </div>
-                        <div class="campo-m2 hidden">
-                            <label>M²:</label>
-                            <input type="text" name="m2[]" oninput="atualizarValorTotal(this)" style="width: 100px;" value="0,00">
-                        </div>
-                        <div>
-                            <label>Valor (R$):</label>
-                            <input type="text" class="valor-input" name="valor[]" onkeyup="mascaraMoeda(this)" style="width: 100px;">
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <div>
+                                <label>Quantidade:</label>
+                                <input type="number" class="quantidade-input" name="quantidade[]" min="1" oninput="atualizarValorTotal(this)" style="width: 100px;">
+                            </div>
+                            <div class="campo-kg hidden">
+                                <label>KG:</label>
+                                <input type="text" name="kg[]" oninput="atualizarValorTotal(this)" style="width: 100px;" value="0,00">
+                            </div>
+                            <div class="campo-ml hidden">
+                                <label>ML:</label>
+                                <input type="text" name="ml[]" oninput="atualizarValorTotal(this)" style="width: 100px;" value="0,00">
+                            </div>
+                            <div class="campo-m2 hidden">
+                                <label>M²:</label>
+                                <input type="text" name="m2[]" oninput="atualizarValorTotal(this)" style="width: 100px;" value="0,00">
+                            </div>
+                            <div>
+                                <label>Valor (R$):</label>
+                                <input type="text" class="valor-input" name="valor[]" onkeyup="mascaraMoeda(this)" style="width: 100px;">
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
-            <button type="button" onclick="adicionarProduto()">+ Adicionar Produto</button>
-        </div> -->
-        <div>
-            <!-- Produto -->
-            <h4>Adicionar Novo Produto</h4>
-            <div id="produtos-container" style="background-color: #d3f0ff;">
-                <div class="produto-item" style="margin-bottom: 20px; padding: 10px;">
-                    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
-                        <div style="width: 75%;">
-                            <label>Produto:</label>
-                            <select name="produto[]" class="produto-select">
-                                <option value="">Selecione um produto</option>
-                                <?php $sql = "SELECT * FROM produtos ORDER BY nome ASC";
-                                $result2 = $conn->query($sql); ?>
-                                <?php while ($row2 = $result2->fetch_assoc()): ?>
-                                    <?php
-
-                                    $nome = htmlspecialchars($row2['nome']);
-                                    $tipo = htmlspecialchars($row2['tipo']);
-                                    $texto = $tipo ? "$nome - $tipo" : $nome;
-                                    ?>
-                                    <option value="<?= $row2['id'] ?>" data-valor="<?= $row2['valor'] ?>" data-tipo="<?= $tipo ?>">
-                                        <?= $texto ?>
-                                    </option>
-
-                                <?php endwhile; ?>
-                            </select>
+                <button type="button" onclick="adicionarProduto()">+ Adicionar Produto</button>
+            </div> -->
+            <div>
+                <!-- Produto -->
+                <h4>Adicionar Novo Produto</h4>
+                <div id="produtos-container" style="background-color: #d3f0ff;">
+                    <div class="produto-item" style="margin-bottom: 20px; padding: 10px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+                            <div style="width: 75%;">
+                                <label>Produto:</label>
+                                <select name="produto[]" class="produto-select">
+                                    <option value="">Selecione um produto</option>
+                                    <?php $sql = "SELECT * FROM produtos ORDER BY nome ASC";
+                                    $result2 = $conn->query($sql); ?>
+                                    <?php while ($row2 = $result2->fetch_assoc()): ?>
+                                        <?php
+                                        $nome = htmlspecialchars($row2['nome']);
+                                        $tipo = htmlspecialchars($row2['tipo']);
+                                        $texto = $tipo ? "$nome - $tipo" : $nome;
+                                        ?>
+                                        <option value="<?= $row2['id'] ?>" data-valor="<?= $row2['valor'] ?>" data-tipo="<?= $tipo ?>">
+                                            <?= $texto ?>
+                                        </option>
+                                    <?php endwhile; ?>
+                                </select>
+                            </div>
                         </div>
-                    </div>
-                    <div style="display: flex; align-items: center; gap: 10px;">
-                        <div>
-                            <label>Quantidade:</label>
-                            <input type="number" class="quantidade-input" name="quantidade[]" min="1" oninput="atualizarValorTotal(this)" style="width: 100px;">
-                        </div>
-                        <div class="campo-kg hidden">
-                            <label>KG:</label>
-                            <input type="text" name="kg[]" oninput="atualizarValorTotal(this)" style="width: 100px;" value="0,000">
-                        </div>
-                        <div class="campo-ml hidden">
-                            <label>ML:</label>
-                            <input type="text" name="ml[]" oninput="atualizarValorTotal(this)" style="width: 100px;" value="0,000">
-                        </div>
-                        <div class="campo-m2 hidden">
-                            <label>M²:</label>
-                            <input type="text" name="m2[]" oninput="atualizarValorTotal(this)" style="width: 100px;" value="0,000">
-                        </div>
-                        <div>
-                            <label>Valor (R$):</label>
-                            <input type="text" class="valor-input" name="valor[]" onkeyup="mascaraMoeda(this)" style="width: 100px;">
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <div>
+                                <label>Quantidade:</label>
+                                <input type="number" class="quantidade-input" name="quantidade[]" min="1" oninput="atualizarValorTotal(this)" style="width: 100px;">
+                            </div>
+                            <div class="campo-kg hidden">
+                                <label>KG:</label>
+                                <input type="text" name="kg[]" oninput="atualizarValorTotal(this)" style="width: 100px;" value="0,000">
+                            </div>
+                            <div class="campo-ml hidden">
+                                <label>ML:</label>
+                                <input type="text" name="ml[]" oninput="atualizarValorTotal(this)" style="width: 100px;" value="0,000">
+                            </div>
+                            <div class="campo-m2 hidden">
+                                <label>M²:</label>
+                                <input type="text" name="m2[]" oninput="atualizarValorTotal(this)" style="width: 100px;" value="0,000">
+                            </div>
+                            <div>
+                                <label>Valor (R$):</label>
+                                <input type="text" class="valor-input" name="valor[]" onkeyup="mascaraMoeda(this)" style="width: 100px;">
+                            </div>
                         </div>
                     </div>
                 </div>
+                <!-- Botão de adicionar -->
+                <button type="button" onclick="adicionarProduto()">+ Adicionar Produto</button>
+                <label for="desconto">Desconto:</label>
+                <input type="text" name="desconto" id="desconto" onkeyup="mascaraDesconto(this)" style="width: 200px;" value="<?= ($venda['desconto']) ?>">
             </div>
-
-            <!-- Botão de adicionar -->
-            <button type="button" onclick="adicionarProduto()">+ Adicionar Produto</button>
-
-            <label for="desconto">Desconto:</label>
-            <input type="text" name="desconto" id="desconto" onkeyup="mascaraDesconto(this)" style="width: 200px;" value="<?= ($venda['desconto']) ?>">
-        </div>
-
-
-        <label for="tipo_pagamento">Tipo de Pagamento:</label>
-        <select name="tipo_pagamento" required>
-            <option value="Pix" <?= $venda['tipo_pagamento'] === 'Pix' ? 'selected' : '' ?>>Pix</option>
-            <option value="Crédito" <?= $venda['tipo_pagamento'] === 'Crédito' ? 'selected' : '' ?>>Cartão de Crédito</option>
-            <option value="Débito" <?= $venda['tipo_pagamento'] === 'Débito' ? 'selected' : '' ?>>Cartão de Débito</option>
-            <option value="Dinheiro" <?= $venda['tipo_pagamento'] === 'Dinheiro' ? 'selected' : '' ?>>Dinheiro</option>
-        </select>
-
-        <label for="status">Status:</label>
-        <select name="status" required>
-            <option value="Pago" <?= $venda['status'] === 'Pago' ? 'selected' : '' ?>>Pago</option>
-            <option value="A Receber" <?= $venda['status'] === 'A Receber' ? 'selected' : '' ?>>A Receber</option>
-        </select>
-
-        <label for="descricao">Descrição:</label>
-        <textarea name="descricao"><?= htmlspecialchars($venda['descricao']) ?></textarea>
-
-        <button type="submit">Salvar Alterações</button>
-    </form>
+            <label for="tipo_pagamento">Tipo de Pagamento:</label>
+            <select name="tipo_pagamento" required>
+                <option value="Pix" <?= $venda['tipo_pagamento'] === 'Pix' ? 'selected' : '' ?>>Pix</option>
+                <option value="Crédito" <?= $venda['tipo_pagamento'] === 'Crédito' ? 'selected' : '' ?>>Cartão de Crédito</option>
+                <option value="Débito" <?= $venda['tipo_pagamento'] === 'Débito' ? 'selected' : '' ?>>Cartão de Débito</option>
+                <option value="Dinheiro" <?= $venda['tipo_pagamento'] === 'Dinheiro' ? 'selected' : '' ?>>Dinheiro</option>
+            </select>
+            <label for="status">Status:</label>
+            <select name="status" required>
+                <option value="Pago" <?= $venda['status'] === 'Pago' ? 'selected' : '' ?>>Pago</option>
+                <option value="A Receber" <?= $venda['status'] === 'A Receber' ? 'selected' : '' ?>>A Receber</option>
+            </select>
+            <label for="descricao">Descrição:</label>
+            <textarea name="descricao"><?= htmlspecialchars($venda['descricao']) ?></textarea>
+            <button type="submit">Salvar Alterações</button>
+        </form>
+    </div>
 
     <script>
         // Armazenar todos os produtos em um objeto para fácil acesso
@@ -899,6 +740,3 @@ function verificarCPF($cpf)
         });
     </script>
 
-</body>
-
-</html>
