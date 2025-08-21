@@ -69,11 +69,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     <input class="form-control" type="email" name="email" value="<?= $cliente['email'] ?? '' ?>">
                 </div>
 
-
                 <div class="col-md-4">
                     <label class="form-label mt-2">CEP:</label>
                     <input class="form-control" type="text" name="cep" id="cep" required value="<?= $cliente['cep'] ?? '' ?>">
                 </div>
+                
                 <div class="col-md-6">
                     <label class="form-label mt-2">Endereço:</label>
                     <input class="form-control" type="text" name="endereco" id="endereco" required value="<?= $cliente['endereco'] ?? '' ?>">

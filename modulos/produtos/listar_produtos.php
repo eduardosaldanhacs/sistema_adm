@@ -127,11 +127,11 @@ $produtos = $result->fetch_all(MYSQLI_ASSOC);
                             <div style="display: flex; align-items:center; justify-content: center; margin-top:10px">
                                 <form action="<?= SITE ?>editar_produto" method="GET">
                                     <input type="hidden" name="id" value="<?= $produto['id'] ?>">
-                                    <button type="submit" class="btn btn-editar">✏️ Editar</button>
+                                    <button type="submit" class="btn btn-primary me-2"><i class="fa-solid fa-pen-to-square text-white"></i> Editar</button>
                                 </form>
                                 <form action="<?= SITE ?>excluir_produto" method="POST">
                                     <input type="hidden" name="id" value="<?= $produto['id'] ?>">
-                                    <button type="submit" class="btn btn-excluir" onclick="return confirm('Tem certeza que deseja excluir este produto?')">🗑️ Excluir</button>
+                                    <button type="submit" class="btn btn-danger" onclick="return confirm('Tem certeza que deseja excluir este produto?')"><i class="fa-solid fa-trash-can text-white"></i> Excluir</button>
                                 </form>
                             </div>
                         </td>

@@ -9,7 +9,7 @@ $mensagem = '';
 
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $nome = trim($_POST['nome']);
-   $tipo = !empty($_POST['tipo']) ? trim($_POST['tipo']) : null;
+    $tipo = !empty($_POST['tipo']) ? trim($_POST['tipo']) : null;
 
 
     // Remove R$, pontos e converte vírgula por ponto para salvar como decimal
@@ -26,87 +26,46 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 }
 ?>
 
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <title>Cadastro de Produtos</title>
-    <style>
+<title>Cadastro de Produtos</title>
+<div class="container py-3">
+    <div class="py-2">
+        <h4 class="text-center text-uppercase fw-normal">Cadastro de Produtos</h4>
+    </div>
+    <form method="post" class="row justify-content-center align-items-center">
+        <div class="col-md-6 border bg-dark text-white border-light shadow rounded p-3">
+            <div class="row justify-content-center align-items-center">
+                <div class="">
+                    <label for="nome" class="form-label mt-1">Nome</label>
+                    <input type="text" name="nome" id="nome" class="form-control" required>
+                </div>
 
-        .menu-item {
-            margin: 0 15px;
-            text-align: center;
-            color: black;
-            font-size: 14px;
-            cursor: pointer;
-            text-decoration: none;
-        }
+                <div class="">
+                    <label for="tipo" class="form-label mt-1">Tipo (opcional)</label>
+                    <input type="text" name="tipo" id="tipo" class="form-control">
+                </div>
 
-        .menu-item:hover {
-            opacity: 0.7;
-        }
+                <div>
+                    <label for="valor" class="form-label mt-1">Valor (R$)</label>
+                    <input type="text" name="valor" id="valor" class="form-control" required placeholder="R$ 0,00">
+                </div>
 
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: rgb(251, 250, 250);
-            padding: 20px;
-        }
+                <div>
+                    <button type="submit" class="btn btn-orange mt-3 w-100">Salvar Produto</button>
+                </div>
 
-        .menu {
-            display: flex;
-            justify-content: center;
-            background-color: rgb(248, 245, 245);
-            padding: 10px;
-        }
-
-        .menu-item img {
-            width: 40px;
-            height: 40px;
-            display: block;
-            margin: 0 auto 5px auto;
-        }
-
-        body { font-family: Arial, sans-serif; background: #f8f8f8; padding: 20px; }
-        form { background: white; padding: 20px; border-radius: 8px; max-width: 500px; margin: auto; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
-        label { display: block; margin-top: 10px; font-weight: bold; }
-        input, select, textarea { width: 100%; padding: 8px; margin-top: 5px; border-radius: 4px; border: 1px solid #ccc; }
-        button { margin-top: 20px; background: #007bff; color: white; padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; }
-        button:hover { background: #0056b3; }
-        .mensagem { text-align: center; color: green; margin-top: 20px; }
-        a { display: block; text-align: center; margin-top: 20px; text-decoration: none; color: #007bff; }
-    </style>
-
-</head>
-<body>
-<div class="form-container">
-    <h2 style="text-align:center;">Cadastro de Produtos</h2>
-    <form method="post">
-        <label for="nome">Nome</label>
-        <input type="text" name="nome" id="nome" required>
-
-        <label for="tipo">Tipo (opcional)</label>
-        <input type="text" name="tipo" id="tipo">
-
-        <label for="valor">Valor (R$)</label>
-        <input type="text" name="valor" id="valor" required placeholder="R$ 0,00">
-
-        <button type="submit">Salvar Produto</button>
-
-        <?php if (!empty($mensagem)) echo "<div class='mensagem'>$mensagem</div>"; ?>
+                <?php if (!empty($mensagem)) echo "<div class='mensagem'>$mensagem</div>"; ?>
+            </div>
+        </div>
     </form>
 </div>
 
 <!-- Máscara de moeda -->
 <script>
-document.getElementById('valor').addEventListener('input', function (e) {
-    let v = e.target.value.replace(/\D/g, '');
-    v = (v / 100).toFixed(2) + '';
-    v = v.replace('.', ',');
-    v = v.replace(/(\d)(?=(\d{3})+(?!\d))/g, '$1.');
-    e.target.value = 'R$ ' + v;
-});
+    document.getElementById('valor').addEventListener('input', function(e) {
+        let v = e.target.value.replace(/\D/g, '');
+        v = (v / 100).toFixed(2) + '';
+        v = v.replace('.', ',');
+        v = v.replace(/(\d)(?=(\d{3})+(?!\d))/g, '$1.');
+        e.target.value = 'R$ ' + v;
+    });
 </script>
-
-</body>
-</html>
